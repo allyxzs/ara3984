@@ -1,0 +1,10 @@
+name: ara3984
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Currency & Travel Guide — interactive guide to currency & travel money with worked examples, common traps and frequently asked questions (ARA 3984, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3984:
+    main: src/main.cr
